@@ -1,0 +1,30 @@
+# Core dependencies
+torch==1.12.1
+transformers==4.45.0
+accelerate==0.26.0
+datasets==2.21.0
+tokenizers==0.20.3
+safetensors==0.7.0
+
+# Training utilities
+tqdm==4.67.1
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.6.1
+
+# Hugging Face
+huggingface-hub==0.36.0
+peft==0.6.0
+
+# Logging and monitoring
+tensorboard==2.20.0
+wandb==0.23.1
+
+# Utilities
+PyYAML==6.0.3
+filelock==3.19.1
+packaging==25.0
+regex==2025.11.3
+
+# Optional: Evaluation (WARNING: installs PyTorch 2.x, breaks training)
+# lm_eval==0.4.9.1
