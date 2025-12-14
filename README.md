@@ -136,7 +136,7 @@ Train using OREO or ILQL on generated trajectories:
 
 | Algorithm | Method | Key Hyperparameters |
 |-----------|--------|---------------------|
-| OREO | Soft Bellman + Value Head | beta=0.5, kl_coef=0.1 |
+| OREO | Soft Bellman + Value Head | beta=1.5, kl_coef=0.5 |
 | ILQL | Implicit Q-Learning + Expectile | tau=0.6, beta=0.1 |
 
 ## Model Output Format
@@ -145,13 +145,11 @@ The model generates responses in this format:
 
 ```
 <think>
-Step 1: [reasoning]
-[calculation]
-
-Step 2: [reasoning]
-[calculation]
+Sarah starts with 5 apples.
+She buys 3 more, so she has 5 + 3 = 8 apples.
+Then she gives 2 apples to her friend, leaving her with 8 - 2 = 6 apples.
 </think>
-#### [NUMBER]
+#### 6
 ```
 
 - `<think>` and `</think>` are special tokens
